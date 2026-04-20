@@ -28,7 +28,7 @@ export default function Kontakt() {
               E-Mail schreiben
             </a>
             <Link
-              href="https://booking.market-compass.de/market-compass"
+              href="https://booking.market-compass.de/market-compass/?service=17&location=4&staff=5&show_service=1"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold border-2 border-indigo-400 text-indigo-500 hover:bg-indigo-50 transition-all text-base w-full sm:w-auto"

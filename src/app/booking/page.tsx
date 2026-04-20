@@ -213,7 +213,7 @@ export default function BookingPage() {
               </p>
               <div className="mt-10">
                 <a
-                  href="https://booking.market-compass.de/market-compass"
+                  href="https://booking.market-compass.de/market-compass/?service=17&location=4&staff=5&show_service=1"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mc-admin-btn inline-flex items-center gap-2 px-8 py-3.5 rounded-xl font-semibold text-base"

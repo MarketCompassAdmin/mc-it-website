@@ -33,26 +33,15 @@ export default function Hero() {
 
         {/* CTAs */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 mc-animate-up" style={{ animationDelay: "0.3s" }}>
-          <Link href="#kontakt" className="mc-admin-btn px-8 py-3.5 rounded-xl font-semibold text-base w-full sm:w-auto">
-            Kostenlose Beratung
-          </Link>
           <Link
-            href="https://booking.market-compass.de/market-compass"
+            href="https://booking.market-compass.de/market-compass/?service=17&location=4&staff=5&show_service=1"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-semibold border-2 border-indigo-400 text-indigo-500 hover:bg-indigo-50 transition-all text-base w-full sm:w-auto"
+            className="mc-admin-btn px-8 py-3.5 rounded-xl font-semibold text-base w-full sm:w-auto"
           >
-            Booking starten
-            <svg className="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-            </svg>
+            Kostenlose Beratung
           </Link>
         </div>
-
-        {/* Trust indicator */}
-        <p className="mt-8 text-sm text-slate-500 mc-animate-up" style={{ animationDelay: "0.4s" }}>
-         booking.market-compass.de — Sofort selbstregistrieren und loslegen
-        </p>
       </div>
     </section>
   );
