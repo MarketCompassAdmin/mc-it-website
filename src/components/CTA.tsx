@@ -17,7 +17,7 @@ export default function CTA() {
               Beratung anfragen
             </Link>
             <Link
-              href="https://booking.market-compass.de"
+              href="https://booking.market-compass.de/market-compass"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-semibold border-2 border-indigo-400 text-indigo-300 hover:bg-white/10 transition-all text-base w-full sm:w-auto"
