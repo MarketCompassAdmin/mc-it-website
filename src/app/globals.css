@@ -204,3 +204,111 @@
   animation: mc-slide-right 0.35s ease forwards;
   animation-fill-mode: both;
 }
+
+/* ── Cookie Banner ── */
+.mc-cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: rgba(15, 13, 42, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(99, 102, 241, 0.3);
+  padding: 1rem 1.5rem;
+  animation: mc-slide-up 0.4s ease forwards;
+}
+
+@keyframes mc-slide-up {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.mc-cookie-content {
+  max-width: 80rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.mc-cookie-icon {
+  flex-shrink: 0;
+  color: #a78bfa;
+}
+
+.mc-cookie-text {
+  flex: 1;
+  min-width: 240px;
+}
+
+.mc-cookie-text strong {
+  color: white;
+  font-size: 0.95rem;
+}
+
+.mc-cookie-text p {
+  color: #cbd5e1;
+  font-size: 0.8rem;
+  margin-top: 0.15rem;
+  line-height: 1.4;
+}
+
+.mc-cookie-text a {
+  color: #a78bfa;
+}
+
+.mc-cookie-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.mc-cookie-accept {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 0.8rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.625rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);
+}
+
+.mc-cookie-accept:hover {
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.6);
+  transform: translateY(-1px);
+}
+
+.mc-cookie-decline {
+  background: transparent;
+  color: #94a3b8;
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.625rem;
+  border: 1px solid #334155;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.mc-cookie-decline:hover {
+  color: #cbd5e1;
+  border-color: #475569;
+}
+
+@media (max-width: 640px) {
+  .mc-cookie-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .mc-cookie-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

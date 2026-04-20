@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import CookieBanner from "@/components/CookieBanner";
 
 export const metadata: Metadata = {
   title: "Market Compass | IT-Dienstleistungen für Unternehmen",
@@ -21,6 +22,7 @@ export default function RootLayout({
     <html lang="de">
       <body className="mc-admin-bg antialiased">
         {children}
+        <CookieBanner />
       </body>
     </html>
   );

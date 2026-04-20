@@ -41,10 +41,12 @@ export default function Nav() {
           {/* CTA */}
           <div className="hidden md:block">
             <Link
-              href="#kontakt"
+              href="https://booking.market-compass.de/market-compass"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mc-admin-btn px-5 py-2 rounded-xl font-semibold text-sm"
             >
-              Beratung Termin
+              Termin ausmachen
             </Link>
           </div>
 
@@ -83,11 +85,13 @@ export default function Nav() {
                 </Link>
               ))}
               <Link
-                href="#kontakt"
+                href="https://booking.market-compass.de/market-compass"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="mc-admin-btn mt-2 text-center px-5 py-2 rounded-xl font-semibold text-sm"
                 onClick={() => setMobileOpen(false)}
               >
-                Beratung Termin
+                Termin ausmachen
               </Link>
             </div>
           </div>
