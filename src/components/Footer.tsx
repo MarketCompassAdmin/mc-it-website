@@ -17,7 +17,7 @@ export default function Footer() {
           <nav className="flex items-center gap-6 text-sm">
             <Link href="/impressum" className="text-slate-400 hover:text-white transition-colors">Impressum</Link>
             <Link href="/datenschutz" className="text-slate-400 hover:text-white transition-colors">Datenschutz</Link>
-            <Link href="https://booking.market-compass.de" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors">Booking</Link>
+            <Link href="/booking" className="text-slate-400 hover:text-white transition-colors">Booking</Link>
           </nav>
         </div>
 

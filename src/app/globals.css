@@ -312,3 +312,22 @@
     justify-content: flex-end;
   }
 }
+
+/* ── Booking iframe responsive ── */
+.mc-booking-iframe-wrapper {
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .mc-booking-iframe-wrapper {
+    height: 500px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mc-booking-iframe-wrapper {
+    height: 600px;
+  }
+}

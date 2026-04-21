@@ -9,7 +9,7 @@ export default function Nav() {
   const links = [
     { href: "#leistungen", label: "Leistungen" },
     { href: "#ueber-uns", label: "Über Uns" },
-    { href: "https://booking.market-compass.de", label: "Booking", external: true },
+    { href: "/booking", label: "Booking" },
     { href: "#kontakt", label: "Kontakt" },
   ];
 
@@ -25,12 +25,10 @@ export default function Nav() {
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-1 text-sm">
-            {links.map(({ href, label, external }) => (
+            {links.map(({ href, label }) => (
               <Link
                 key={href}
                 href={href}
-                target={external ? "_blank" : undefined}
-                rel={external ? "noopener noreferrer" : undefined}
                 className="px-3.5 py-1.5 rounded-lg font-medium transition-all duration-200 text-slate-300 hover:text-white hover:bg-white/10"
               >
                 {label}
@@ -72,12 +70,10 @@ export default function Nav() {
         {mobileOpen && (
           <div className="md:hidden pb-4">
             <div className="flex flex-col gap-1">
-              {links.map(({ href, label, external }) => (
+              {links.map(({ href, label }) => (
                 <Link
                   key={href}
                   href={href}
-                  target={external ? "_blank" : undefined}
-                  rel={external ? "noopener noreferrer" : undefined}
                   className="px-3.5 py-2 rounded-lg font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-all"
                   onClick={() => setMobileOpen(false)}
                 >

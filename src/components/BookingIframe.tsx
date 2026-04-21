@@ -33,14 +33,16 @@ export default function BookingIframe({ active }: BookingIframeProps) {
 
   return (
     <div className="mc-admin-card overflow-hidden">
-      <iframe
-        src="https://booking.market-compass.de/market-compass?iframe=1"
-        style={{ width: "100%", height: "600px", maxWidth: "100%", border: "none" }}
-        title="MC Booking — Terminbuchung"
-        allow="accelerometer; camera; encrypted-media; geolocation; gyroscope; microphone; midi"
-        sandbox="allow-forms allow-modals allow-popups allow-same-origin allow-scripts"
-        loading="lazy"
-      />
+      <div className="mc-booking-iframe-wrapper">
+        <iframe
+          src="https://booking.market-compass.de/market-compass?iframe=1"
+          style={{ width: "100%", height: "100%", border: "none" }}
+          title="MC Booking — Terminbuchung"
+          allow="accelerometer; camera; encrypted-media; geolocation; gyroscope; microphone; midi"
+          sandbox="allow-forms allow-modals allow-popups allow-same-origin allow-scripts"
+          loading="lazy"
+        />
+      </div>
     </div>
   );
 }
