@@ -11,6 +11,9 @@ export const metadata: Metadata = {
     description: "Moderne Webseiten, Prozessautomatisierung, KI-Lösungen und IT-Beratung für Unternehmen.",
     type: "website",
   },
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
